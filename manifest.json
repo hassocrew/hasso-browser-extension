@@ -1,0 +1,29 @@
+{
+  "manifest_version": 3,
+  "name": "hassō",
+  "short_name": "hassō",
+  "version": "0.1.0",
+  "description": "__MSG_description__",
+  "key": "MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEA0EvnLFp2Qp6QtI00DWjEkjQ5pacFnffpJX5iDLZkWp4iiekeNK9U1TSUWnVxhiv4LYdJnq6a3DTZWT7PUyB0eNCqmjFS5FanSjH0kYDJQyk2sIVxfIRUcoX6elXS4YyvrkcU92spVJc11Np03QnVY4B73zSxvE4t06D0DKbhepbv/zBlFUKTDdTQfB1uixlt5eevL++DXEkRjSvzk3n5S5lWpxDOj7ikseopdVj0886GZYPo0YxKLXCT53jgRRli4PFDwJSjuP/o1cKUAQcrJOVHQdrA37mWjT/9fn5MeqpagB266IASqHl3ECgEffK5WRFjUCDKJJBDne+CWKCDjwIDAQAB",
+  "minimum_chrome_version": "116",
+  "background": {
+    "service_worker": "background.js",
+    "type": "module"
+  },
+  "permissions": [
+    "debugger",
+    "nativeMessaging",
+    "tabs",
+    "tabGroups",
+    "storage",
+    "alarms"
+  ],
+  "icons": {
+    "16": "icons/16.png",
+    "32": "icons/32.png",
+    "48": "icons/48.png",
+    "128": "icons/128.png"
+  },
+  "default_locale": "en",
+  "homepage_url": "https://hasso.studio"
+}

@@ -1,0 +1,16 @@
+{
+  "name": "hasso-browser-extension",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "The hassō extension for Chrome and Edge: lets your hassō helper use your own browser when you ask.",
+  "license": "MIT",
+  "homepage": "https://hasso.studio",
+  "scripts": {
+    "build": "node build.mjs",
+    "build:store": "node build.mjs --store"
+  },
+  "devDependencies": {
+    "esbuild": "^0.25.12"
+  }
+}
